@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muslim Trader Sharif | 100% Free Trading Education</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom Tailwind Theme Colors & Animation -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        emeraldDeep: '#064e3b',
+                        emeraldDark: '#022c22',
+                        goldWarm: '#f59e0b',
+                        telegramBlue: '#229ED9',
+                        telegramHover: '#1b88bc',
+                    },
+                    animation: {
+                        'soft-pulse': 'softPulse 2.2s infinite',
+                    },
+                    keyframes: {
+                        softPulse: {
+                            '0%, 100%': { boxShadow: '0 0 0 0 rgba(34, 158, 217, 0.55)' },
+                            '50%': { boxShadow: '0 0 0 10px rgba(34, 158, 217, 0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle radial grid for visual depth */
+        .bg-emerald-mesh {
+            background-color: #022c22;
+            background-image: radial-gradient(rgba(245, 158, 11, 0.08) 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white antialiased selection:bg-goldWarm selection:text-emeraldDark flex items-center justify-center min-h-screen p-0 sm:p-4">
+
+    <!-- =====================================================================
+         ULTRA-COMPACT MOBILE CONTAINER (Fits cleanly without long scrolling)
+         ===================================================================== -->
+    <main class="w-full max-w-md bg-emerald-mesh sm:rounded-3xl border-x sm:border border-emerald-800/70 shadow-2xl px-5 py-6 flex flex-col justify-between min-h-screen sm:min-h-0">
+        
+        <!-- 1. CLEAN HEADER: CIRCULAR LOGO, BADGE & HEADLINE -->
+        <header class="text-center">
+            <!-- Circular Logo Image Slot (Replace "logo.png" with your logo file) -->
+            <div class="relative inline-block mb-3">
+                <div class="w-20 h-20 rounded-full p-1 bg-gradient-to-tr from-goldWarm via-amber-300 to-emerald-400 mx-auto shadow-lg">
+                    <img 
+                        src="logo.png" 
+                        alt="Muslim Trader Sharif Logo" 
+                        onerror="this.src='https://placehold.co/180x180/064e3b/f59e0b?text=MTS'"
+                        class="w-full h-full object-cover rounded-full border-2 border-emeraldDark bg-emeraldDeep"
+                    >
+                </div>
+            </div>
+
+            <!-- Educational Badge -->
+            <div class="mb-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-goldWarm/15 border border-goldWarm/40 text-goldWarm text-[11px] font-bold tracking-wide uppercase">
+                    <span class="w-1.5 h-1.5 rounded-full bg-goldWarm animate-ping"></span>
+                    100% Free Trading Education
+                </span>
+            </div>
+
+            <!-- Main Brand Headline -->
+            <h1 class="text-2xl sm:text-[26px] font-extrabold tracking-tight text-white">
+                Muslim Trader Sharif
+            </h1>
+            <p class="text-xs text-emerald-200/90 mt-1 leading-relaxed">
+                Simple aur disciplined tareeke se Chart Reading &amp; Price Action seekhein bilkul basic se.
+            </p>
+
+            <!-- 2. PRIMARY PROMINENT 'JOIN TELEGRAM CHANNEL' BUTTON -->
+            <div class="mt-4">
+                <a href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer"
+                   class="telegram-btn animate-soft-pulse w-full flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#229ED9] to-[#1982b5] hover:from-[#28aae8] hover:to-[#1d92cc] text-white font-extrabold text-sm py-3.5 px-5 rounded-2xl shadow-lg transition-transform active:scale-[0.98]">
+                    <!-- Telegram Paper-Plane SVG Icon -->
+                    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                    <span>Join Telegram Channel</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- 3. COMPACT 3-POINT LEARNING CARD -->
+        <section class="my-5 bg-emeraldDeep/65 backdrop-blur-sm border border-emerald-700/60 rounded-2xl p-4 shadow-md">
+            <h2 class="text-xs font-extrabold uppercase tracking-wider text-goldWarm mb-3 flex items-center gap-1.5">
+                <span class="w-1.5 h-3.5 bg-goldWarm rounded-full inline-block"></span>
+                Channel Mein Kya Seekhne Ko Milega:
+            </h2>
+
+            <ul class="space-y-3 text-xs">
+                <!-- Point 1 -->
+                <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-goldWarm/20 border border-goldWarm/50 text-goldWarm font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                        1
+                    </span>
+                    <div>
+                        <strong class="text-white font-bold block">Basic to Advance Price Action</strong>
+                        <span class="text-emerald-100/80 text-[11px]">Candlestick psychology, support-resistance aur trendlines samajhna.</span>
+                    </div>
+                </li>
+
+                <!-- Point 2 -->
+                <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-goldWarm/20 border border-goldWarm/50 text-goldWarm font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                        2
+                    </span>
+                    <div>
+                        <strong class="text-white font-bold block">Strict Risk &amp; Capital Management</strong>
+                        <span class="text-emerald-100/80 text-[11px]">Stop-loss discipline aur apni capital ko safe rakhne ke zaroori rules.</span>
+                    </div>
+                </li>
+
+                <!-- Point 3 -->
+                <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-goldWarm/20 border border-goldWarm/50 text-goldWarm font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                        3
+                    </span>
+                    <div>
+                        <strong class="text-white font-bold block">Live Market Chart Analysis <span class="text-goldWarm">(Educational Only)</span></strong>
+                        <span class="text-emerald-100/80 text-[11px]">Daily chart breakdowns taaki aap khud market analysis seekh sakein.</span>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 4. SECOND 'JOIN TELEGRAM NOW' BUTTON & COMPACT DISCLAIMER -->
+        <footer>
+            <a href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer"
+               class="telegram-btn w-full flex items-center justify-center gap-2.5 bg-goldWarm hover:bg-amber-400 text-emeraldDark font-extrabold text-sm py-3.5 px-5 rounded-2xl shadow-lg transition-transform active:scale-[0.98] mb-4">
+                <!-- Telegram Paper-Plane SVG Icon -->
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Join Telegram Now</span>
+            </a>
+
+            <!-- Compact SEBI-Compliant Educational Disclaimer -->
+            <p class="text-[10px] text-emerald-200/70 text-center leading-relaxed border-t border-emerald-800/70 pt-3">
+                <strong class="text-goldWarm">Disclaimer:</strong> Sirf educational purpose ke liye. Hum koi SEBI registered advisor nahi hain aur na hi koi guaranteed profit tips dete hain.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- =====================================================================
+         SINGLE-VARIABLE TELEGRAM LINK CONFIGURATION
+         ===================================================================== -->
+    <script>
+        // Apna Telegram Channel link yahan ek baar daalein, dono buttons automatic update ho jayenge:
+        const TELEGRAM_LINK = "https://t.me/YOUR_TELEGRAM_USERNAME";
+
+        document.addEventListener("DOMContentLoaded", () => {
+            try {
+                const buttons = document.querySelectorAll(".telegram-btn");
+                buttons.forEach((btn) => {
+                    btn.setAttribute("href", TELEGRAM_LINK);
+                });
+            } catch (error) {
+                console.error("Error updating Telegram links:", error);
+            }
+        });
+    </script>
+</body>
+</html>
